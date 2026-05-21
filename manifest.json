@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Universal AI Chat Extractor",
+  "version": "2.0.0",
+  "description": "Extract conversations from ChatGPT, Claude, DeepSeek, Perplexity, Gemini, Grok, Mistral, Poe, Copilot, and more.",
+  "permissions": ["downloads", "sidePanel", "tabs"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*",
+    "https://claude.ai/*",
+    "https://chat.deepseek.com/*",
+    "https://www.perplexity.ai/*",
+    "https://perplexity.ai/*",
+    "https://gemini.google.com/*",
+    "https://grok.com/*",
+    "https://chat.qwen.ai/*",
+    "https://tongyi.aliyun.com/*",
+    "https://chat.mistral.ai/*",
+    "https://poe.com/*",
+    "https://copilot.microsoft.com/*",
+    "https://www.meta.ai/*",
+    "https://meta.ai/*",
+    "https://huggingface.co/*"
+  ],
+  "action": {
+    "default_title": "Open AI Chat Extractor"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.deepseek.com/*",
+        "https://www.perplexity.ai/*",
+        "https://perplexity.ai/*",
+        "https://gemini.google.com/*",
+        "https://grok.com/*",
+        "https://chat.qwen.ai/*",
+        "https://tongyi.aliyun.com/*",
+        "https://chat.mistral.ai/*",
+        "https://poe.com/*",
+        "https://copilot.microsoft.com/*",
+        "https://www.meta.ai/*",
+        "https://meta.ai/*",
+        "https://huggingface.co/chat/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

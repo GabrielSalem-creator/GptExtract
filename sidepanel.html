@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chat Extractor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">&#129302;</div>
+      <h1>AI Chat Extractor</h1>
+      <p class="subtitle">Universal conversation exporter</p>
+    </header>
+
+    <!-- Detected platform -->
+    <div class="card" id="platform-card">
+      <div class="platform-row">
+        <span id="platform-name" class="platform-name">Detecting&hellip;</span>
+        <span id="extraction-mode" class="mode-badge"></span>
+      </div>
+      <p id="session-status" class="status-line neutral">Initializing&hellip;</p>
+    </div>
+
+    <!-- Action button -->
+    <div class="card" id="controls" style="display:none">
+      <button id="extract-btn" class="btn-primary">&#8659;&nbsp; Extract</button>
+    </div>
+
+    <!-- Progress -->
+    <div id="progress-section" style="display:none" class="card">
+      <p id="status-msg" class="status-line neutral">Starting&hellip;</p>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-fill" style="width:0%"></div>
+      </div>
+      <p id="progress-label" class="progress-label"></p>
+    </div>
+
+    <!-- Result / error log -->
+    <div id="log-section" style="display:none" class="card">
+      <p id="log-msg" class="status-line"></p>
+    </div>
+
+    <!-- Shown when on an unsupported site -->
+    <div id="supported-list" style="display:none" class="card">
+      <p class="hint-header">Supported platforms</p>
+      <div class="platform-grid">
+        <span class="pill full">ChatGPT</span>
+        <span class="pill full">Claude</span>
+        <span class="pill full">HuggingChat</span>
+        <span class="pill page">DeepSeek</span>
+        <span class="pill page">Perplexity</span>
+        <span class="pill page">Gemini</span>
+        <span class="pill page">Grok</span>
+        <span class="pill page">Qwen</span>
+        <span class="pill page">Mistral</span>
+        <span class="pill page">Poe</span>
+        <span class="pill page">Copilot</span>
+        <span class="pill page">Meta AI</span>
+      </div>
+      <p class="legend">
+        <span class="pill full" style="font-size:10px">green</span> all conversations (via API) &nbsp;
+        <span class="pill page" style="font-size:10px">blue</span> current page only (no public API)
+      </p>
+    </div>
+
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

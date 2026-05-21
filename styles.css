@@ -1,0 +1,144 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #0d0d0d;
+  color: #e8e8e8;
+  font-size: 14px;
+  padding: 0 0 24px;
+  overflow-x: hidden;
+}
+
+.container { display: flex; flex-direction: column; gap: 10px; }
+
+/* ── Header ── */
+header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 20px 20px 16px;
+  text-align: center;
+  border-bottom: 1px solid #2a2a3a;
+}
+
+.logo { font-size: 32px; line-height: 1; margin-bottom: 8px; }
+
+h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.3px;
+}
+
+.subtitle { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+
+/* ── Cards ── */
+.card {
+  margin: 0 14px;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+/* ── Platform badge ── */
+.platform-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.platform-name {
+  font-weight: 700;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.mode-badge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 99px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.mode-badge.full { background: #0d3d2a; color: #10a37f; border: 1px solid #10a37f44; }
+.mode-badge.page { background: #0a1e40; color: #64b5f6; border: 1px solid #64b5f644; }
+
+/* ── Status lines ── */
+.status-line { font-size: 13px; line-height: 1.5; }
+.status-line.neutral { color: #888; }
+.status-line.ok      { color: #10a37f; }
+.status-line.error   { color: #e05c5c; }
+.status-line.info    { color: #64b5f6; }
+
+/* ── Button ── */
+.btn-primary {
+  width: 100%;
+  padding: 11px 16px;
+  background: #10a37f;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-primary:hover    { background: #0d8a6c; }
+.btn-primary:disabled { background: #1a3d30; color: #3a6a5a; cursor: not-allowed; }
+
+/* ── Progress ── */
+.progress-track {
+  height: 6px;
+  background: #2a2a2a;
+  border-radius: 99px;
+  overflow: hidden;
+  margin: 10px 0 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10a37f, #0d8a6c);
+  border-radius: 99px;
+  transition: width 0.3s ease;
+}
+
+.progress-label { font-size: 11px; color: #555; text-align: right; }
+
+/* ── Supported platforms list ── */
+.hint-header {
+  font-size: 11px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.platform-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 99px;
+  display: inline-block;
+}
+
+.pill.full { background: #0d3d2a; color: #10a37f; border: 1px solid #10a37f44; }
+.pill.page { background: #0a1e40; color: #64b5f6; border: 1px solid #64b5f644; }
+
+.legend { font-size: 11px; color: #555; margin-top: 4px; }
+
+/* ── Code hint ── */
+.hint { color: #888; font-size: 12px; line-height: 1.6; }
